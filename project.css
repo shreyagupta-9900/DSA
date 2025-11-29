@@ -1,0 +1,53 @@
+#h11{
+  text-align: center;
+  padding-top: 5vh;
+}
+
+#m11{
+  padding-top: 5vh;
+  display: flex;
+  gap: 2vw;
+  justify-content: center;
+}
+
+#m22{
+  width: 80vw;
+  padding-top: 10vh;
+  padding-left: 20vw;  
+}
+
+#m33{
+  padding-left: 20vw;
+  padding-top: 10vh;
+  width: 80vw;
+}
+
+#m44{
+  
+  width: 80vw;
+  padding-left: 20vw;
+  padding-top: 10vh;
+}
+#f11{
+border: 1px solid rgb(190, 190, 190);
+border-radius: 10px;
+padding: 2vw;
+}
+#s11{
+  text-align: center;
+  justify-content: center;
+}
+
+
+#m55{
+  width: 90vw;
+  padding-left: 12vw;
+  padding-top: 10vh;
+
+}
+
+#m66{
+  padding-top: 10vh;
+  width: 80vw;
+  padding-left: 30vw;
+}
